@@ -97,17 +97,6 @@ The project followed a structured process from raw data preparation to business 
 
 ```mermaid
 flowchart LR
-    A[Raw Sales Data] --> B[Power Query]
-    B --> C[Data Cleaning]
-    C --> D[Pivot Analysis]
-    D --> E[Interactive Dashboard]
-    E --> F[Business Insights]
-```
-
-
-
-```mermaid
-flowchart LR
     A["Raw Retail Sales Data"] --> B["Data Inspection"]
     B --> C["Power Query Cleaning & Transformation"]
     C --> D["Exploratory Data Analysis"]
