@@ -1,88 +1,238 @@
-# 📊 Global Retail Sales & Profit Analysis
+# 🌍 Global Retail Sales & Profitability Analysis
 
-An interactive Excel dashboard project focused on analyzing global retail sales, profitability, regional performance, and identifying loss-making markets to support data-driven business decisions.
+<div align="center">
 
-## 📌 Project Overview
+**Analyzing Global Performance | Identifying Profitability Gaps | Supporting Better Business Decisions**
 
-This project involves analyzing **51,000+ retail sales records** to understand business performance across different countries, regions, and product categories.
+<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+<img src="https://img.shields.io/badge/Power_Query-742774?style=for-the-badge&logo=microsoftpowerquery&logoColor=white" />
+<img src="https://img.shields.io/badge/Business_Analytics-263238?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Interactive_Dashboard-0969DA?style=for-the-badge" />
 
-Using Microsoft Excel and Power Query, I cleaned and transformed the raw dataset, performed exploratory analysis, and developed interactive dashboards to evaluate sales trends, profitability, and areas requiring business attention.
+</div>
 
-The objective was not just to report sales figures, but to identify profitability gaps and translate analytical findings into actionable business insights.
+An end-to-end retail analytics project focused on evaluating global sales performance, investigating profitability gaps, and identifying loss-making markets to support data-driven business decisions.
 
-## 🎯 Business Objectives
+---
 
-- Analyze overall sales and profit performance.
-- Evaluate regional and country-level sales distribution.
-- Identify loss-making countries and understand their impact on overall profitability.
-- Compare profit margins across regions and product categories.
-- Identify areas requiring pricing and operational improvements.
-- Support better market prioritization through data-driven insights.
+## 📊 01. Project at a Glance
 
-## 🛠️ Tools & Technologies
+<table>
+<tr>
+<td align="center" width="50%">
 
-- **Microsoft Excel** – Data analysis, formulas, Pivot Tables, KPI calculations, and dashboard development.
-- **Power Query** – Data cleaning, transformation, and preparation.
-- **Pivot Tables & Charts** – Summarizing and analyzing business performance.
-- **Conditional Formatting** – Highlighting profitability patterns and performance gaps.
-- **Excel Formulas** – Calculations and analytical metrics.
+### 51,000+
 
-## 🔄 Project Workflow
+**Retail Sales Records Analyzed**
 
-1. **Data Preparation:** Imported and inspected the raw retail dataset.
-2. **Data Cleaning:** Used Power Query to clean and transform the data.
-3. **Exploratory Data Analysis:** Examined sales, profit, and profitability patterns across different business dimensions.
-4. **KPI Development:** Created key performance indicators to measure business performance.
-5. **Dashboard Development:** Built interactive Excel dashboards using Pivot Tables, charts, and slicers.
-6. **Business Insights:** Identified profitability issues and translated findings into actionable recommendations.
+</td>
+<td align="center" width="50%">
 
-## 📈 Key Analysis & Findings
+### 29
 
--  **29 Loss-Making Countries:** Identified 29 countries generating negative profits.
--  **Profitability Impact:** These loss-making countries contributed to approximately **23.4% of overall business profitability erosion**.
--  **Regional Performance:** Analyzed sales distribution and profit margins across different regions.
--  **Product Category Analysis:** Evaluated category-level sales and profitability to identify performance differences.
--  **Business Opportunities:** Highlighted areas where pricing strategies, operational efficiency, and market prioritization could be reviewed.
+**Loss-Making Countries Identified**
 
-## 📊 Dashboard & Analysis
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+
+### 23.4%
+
+**Overall Profitability Erosion**
+
+</td>
+<td align="center" width="50%">
+
+### 4
+
+**Interactive Dashboard Pages**
+
+</td>
+</tr>
+</table>
+
+## 🔍 02. Project Overview
+
+This project analyzes **51,000+ retail sales records** to understand business performance across different countries, regions, and product categories.
+
+Using **Microsoft Excel and Power Query**, I cleaned and transformed the raw dataset, performed exploratory analysis, and developed interactive dashboards to evaluate sales trends, profitability, and areas requiring business attention.
+
+The analysis went beyond reporting sales figures to investigate an important business question:
+
+> **Which markets are generating losses, and how significantly are they affecting overall business profitability?**
+
+By examining profitability across countries, regions, and product categories, I identified loss-making markets and quantified their contribution to overall profitability erosion.
+
+**The objective:** Transform retail sales data into meaningful business insights that can support better pricing strategies, operational efficiency, and market prioritization.
+
+## 🎯 03. Business Objectives
+
+The analysis focused on answering the following business questions:
+
+| Business Question | Analytical Purpose |
+|---|---|
+| How is the business performing overall? | Evaluate sales and profit performance |
+| Which regions contribute most to sales? | Understand regional sales distribution |
+| Which countries are generating negative profits? | Identify loss-making markets |
+| How significantly do loss-making countries affect profitability? | Quantify profitability erosion |
+| How do profit margins vary across regions? | Evaluate regional profitability |
+| Which product categories show different profitability patterns? | Identify potential improvement opportunities |
+
+## 🛠️ 04. Tools & Technologies
+
+| Tool | Application |
+|---|---|
+| **Microsoft Excel** | Data analysis, formulas, Pivot Tables, KPI calculations, and dashboard development |
+| **Power Query** | Data cleaning, transformation, and preparation |
+| **Pivot Tables & Charts** | Summarizing and analyzing business performance |
+| **Conditional Formatting** | Highlighting profitability patterns and performance gaps |
+| **Excel Formulas** | Calculations and analytical metrics |
+
+---
+
+## ⚙️ 05. Analytical Workflow
+
+The project followed a structured process from raw data preparation to business recommendations.
+
+```mermaid
+flowchart TD
+    A["Raw Retail Sales Data"] --> B["Data Inspection"]
+    B --> C["Power Query Cleaning & Transformation"]
+    C --> D["Exploratory Data Analysis"]
+    D --> E["KPI Development"]
+    E --> F["Profitability Analysis"]
+    F --> G["Interactive Excel Dashboards"]
+    G --> H["Business Insights & Recommendations"]
+
+    classDef source fill:#263238,color:#fff,stroke:#263238
+    classDef process fill:#0969DA,color:#fff,stroke:#0969DA
+    classDef output fill:#217346,color:#fff,stroke:#217346
+
+    class A source
+    class B,C,D,E,F,G process
+    class H output
+```
+
+### Key Project Steps
+
+**01. Data Preparation**
+
+Imported and inspected the raw retail dataset to understand its structure and analytical requirements.
+
+**02. Data Cleaning**
+
+Used Power Query to clean, transform, and prepare the dataset for analysis.
+
+**03. Exploratory Data Analysis**
+
+Examined sales, profit, and profitability patterns across different business dimensions.
+
+**04. KPI Development**
+
+Created key performance indicators to evaluate business performance.
+
+**05. Dashboard Development**
+
+Built interactive Excel dashboards using Pivot Tables, charts, and slicers.
+
+**06. Business Investigation**
+
+Identified loss-making countries, evaluated regional profitability, and investigated areas requiring management attention.
+
+---
+
+## 📈 06. Dashboard & Analysis
 
 The project includes a **four-page interactive Excel dashboard**, supported by detailed profitability analysis.
 
-The dashboards provide insights into:
+The dashboards provide multiple perspectives on retail business performance.
 
-- Overall sales and profit performance.
-- Regional sales distribution.
-- Profit margin comparisons.
-- Country-level profitability.
-- Loss-making markets.
-- Product category performance.
+| Analysis Area | Business Focus |
+|---|---|
+| 📊 Overall Performance | Sales and profit performance |
+| 🌍 Regional Analysis | Regional sales distribution |
+| 💰 Profitability Analysis | Profit margin comparisons |
+| 🗺️ Country-Level Analysis | Country-wise profitability |
+| ⚠️ Loss-Making Markets | Identification of countries generating negative profits |
+| 🛒 Product Category Analysis | Category-level sales and profitability |
 
-## 💼 Business Recommendations
+---
 
-Based on the analysis, the findings highlight several areas for management attention:
+## 🔎 07. Key Findings & Business Insights
 
-- Review pricing strategies in loss-making countries.
-- Investigate operational factors contributing to negative profitability.
-- Reassess market prioritization based on profitability rather than sales volume alone.
-- Monitor regional and product-category profit margins to identify underperforming areas.
+### ⚠️ Finding 1: 29 Loss-Making Countries
 
+The analysis identified **29 countries generating negative profits**.
 
-## 🎓 Skills Demonstrated
+This highlighted an important profitability issue: generating sales does not necessarily mean generating positive business returns.
 
-- Data Cleaning & Transformation
-- Exploratory Data Analysis (EDA)
-- Business Performance Analysis
-- Sales & Profitability Analysis
-- KPI Development
-- Pivot Tables & Excel Formulas
-- Data Visualization & Dashboard Design
-- Business Insight Generation
+### 📉 Finding 2: 23.4% Profitability Erosion
 
-## 👤 Author
+The identified loss-making countries contributed to approximately **23.4% of overall business profitability erosion**.
+
+This demonstrated the financial significance of underperforming markets and highlighted the importance of evaluating profitability alongside sales performance.
+
+### 🌍 Finding 3: Regional Performance Differences
+
+Analyzed sales distribution and profit margins across different regions to understand variations in business performance.
+
+### 🛒 Finding 4: Product Category Performance
+
+Evaluated sales and profitability across product categories to identify differences in performance and potential areas requiring attention.
+
+---
+
+## 💼 08. Business Recommendations
+
+The findings highlight several areas where management attention could help improve business profitability.
+
+- **Review pricing strategies:** Reassess pricing in countries generating negative profits.
+- **Investigate operational efficiency:** Examine potential operational factors contributing to negative profitability.
+- **Prioritize profitable markets:** Evaluate market opportunities based on profitability rather than sales volume alone.
+- **Monitor regional performance:** Regularly assess profit margins across regions to identify underperforming areas.
+- **Evaluate product categories:** Review category-level profitability to identify opportunities for improvement.
+
+> **Analytical perspective:** High sales volume does not necessarily translate into strong profitability. Understanding where profits are generated and where they are lost is essential for better business decisions.
+
+---
+
+## 🧠 09. Skills Demonstrated
+
+| Technical Skills | Analytical & Business Skills |
+|---|---|
+| Data Cleaning & Transformation | Exploratory Data Analysis |
+| Power Query | Business Performance Analysis |
+| Excel Formulas | Sales & Profitability Analysis |
+| Pivot Tables & Charts | KPI Development |
+| Interactive Dashboard Design | Profitability Assessment |
+| Conditional Formatting | Business Insight Generation |
+| Data Visualization | Data-Driven Recommendations |
+
+---
+
+## 👤 About the Author
+
+<div align="center">
 
 **Hariom Tomar**
 
 Data Analyst | SQL | Power BI | Excel | Tableau
 
-🔗 [Connect with me on LinkedIn](https://www.linkedin.com/in/hariom-tomar-b2021b19b/)
+*Uncovering patterns in data. Connecting insights to decisions. Driving better business outcomes.*
 
+<br>
+
+<a href="https://www.linkedin.com/in/hariom-tomar-b2021b19b/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://hariomtomar2226-rgb.github.io/">
+<img src="https://img.shields.io/badge/Portfolio-Explore_My_Work-238636?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+<a href="https://github.com/hariomtomar2226-rgb">
+<img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
