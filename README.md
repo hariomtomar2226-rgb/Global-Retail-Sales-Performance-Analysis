@@ -104,6 +104,31 @@ flowchart LR
     E --> F[Business Insights]
 ```
 
+
+
+```mermaid
+flowchart LR
+    A["Raw Retail Sales Data"] --> B["Data Inspection"]
+    B --> C["Power Query Cleaning & Transformation"]
+    C --> D["Exploratory Data Analysis"]
+    D --> E["KPI Development"]
+    E --> F["Profitability Analysis"]
+    F --> G["Interactive Excel Dashboards"]
+    G --> H["Business Insights & Recommendations"]
+
+    classDef source fill:#E5E7EB,color:#111827,stroke:#6B7280,stroke-width:1.5px
+    classDef process fill:#F9FAFB,color:#111827,stroke:#9CA3AF,stroke-width:1.5px
+    classDef output fill:#262626,color:#FFFFFF,stroke:#111111,stroke-width:2px
+
+    class A source
+    class B,C,D,E,F,G process
+    class H output
+
+    linkStyle default stroke:#6B7280,stroke-width:1.8px
+```
+
+
+
 ### Key Project Steps
 
 **01. Data Preparation**
