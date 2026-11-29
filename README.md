@@ -45,12 +45,12 @@ flowchart LR
 <!-- Add your dashboard screenshots below -->
 
 <p align="center">
-  <img src="images/dashboard-1.png" width="48%" />
-  <img src="images/dashboard-2.png" width="48%" />
+  <img src="images/Dashboard.png" width="48%" />
+  <img src="images/Regional Sales Distribution.png" width="48%" />
 </p>
 <p align="center">
-  <img src="images/dashboard-3.png" width="48%" />
-  <img src="images/dashboard-4.png" width="48%" />
+  <img src="images/profit analysis 1.png" width="48%" />
+  <img src="images/profit analysis 2.png" width="48%" />
 </p>
 
 ## 🔍 Key Findings
