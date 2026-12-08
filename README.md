@@ -2,17 +2,7 @@
 
 <div align="center">
 
-**Analyzing Global Performance | Hariom Tomar
-Hariom Tomar
-Hariom Tomar
-Hariom Tomar
-Hariom Tomar
-Hariom Tomar
-Hariom Tomar
-Hariom Tomar
-Hariom Tomar
-Hariom Tomar
-Identifying Profitability Gaps | Supporting Better Business Decisions**
+**Analyzing Global Performance | Identifying Profitability Gaps | Supporting Better Business Decisions**
 
 <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
 <img src="https://img.shields.io/badge/Power_Query-742774?style=for-the-badge&logo=microsoftpowerquery&logoColor=white" />
