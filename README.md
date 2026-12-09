@@ -4,6 +4,7 @@
 
 **Analyzing Global Performance | Hariom Tomar
 Hariom Tomar
+Hariom Tomar
 Identifying Profitability Gaps | Supporting Better Business Decisions**
 
 <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
