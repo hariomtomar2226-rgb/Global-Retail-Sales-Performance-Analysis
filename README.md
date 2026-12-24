@@ -1,4 +1,3 @@
-jn
 
 # 🌍 Global Retail Sales & Profitability Analysis
 
